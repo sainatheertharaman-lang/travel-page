@@ -1,0 +1,51 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.one
+{
+    font-size:25px ;
+    text-decoration:none ;
+    display:inline ;
+    justify-content:center ;
+    padding-top:20px ;
+}
+div{
+    border-color: black;
+    border-style: solid;
+    border-radius: 20px;
+    border-width:1px;
+    margin-top:20px;
+    margin-bottom:20px;
+    padding:5px;
+    padding-left:0px;
+    margin-left:30px;
+    
+}
+button{
+    margin-left:230px;
+}
+.four{
+    background-color: aliceblue;
+}
+.four:hover{
+    background-color:cadetblue;
+}
+.five{
+    color: black;
+}
+.three{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-top:8px;
+}
+img{
+    width:520px;
+    height:500px;
+    padding:15px;
+    margin-left:5px;
+    margin-top:30px; margin-bottom:40px;
+}

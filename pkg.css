@@ -1,0 +1,141 @@
+.packages {
+  padding: 60px 20px;
+  background-color: #f5f9ff;
+  text-align: center;
+}
+
+.packages h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #1f3a8a;
+}
+
+
+.package-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap; 
+}
+
+
+.package-card {
+  background-color: #ffffff;
+  width: 280px;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.package-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+
+.package-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #0f172a;
+}
+
+.package-card p {
+  font-size: 14px;
+  color: #475569;
+  margin: 6px 0;
+}
+
+
+.package-card strong {
+  color: #16a34a;
+  font-size: 16px;
+}
+
+
+.package-card button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.package-card button:hover {
+  background-color: #1e40af;
+}
+@media (max-width: 600px) {
+  .package-card {
+    width: 100%;
+    max-width: 320px;
+  }
+}
+.book-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 20px;
+  background-color: #2563eb;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+  background-color: #1e40af;
+}
+
+
+
+.booking-section {
+  padding: 60px 20px;
+  background-color: #f5f9ff;
+  text-align: center;
+}
+
+.booking-form {
+  max-width: 400px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.booking-form label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.booking-form input,
+.booking-form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.booking-form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.booking-form button:hover {
+  background-color: #1e40af;
+}

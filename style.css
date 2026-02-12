@@ -1,0 +1,19 @@
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+body{
+    background-image: url("Background.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+.one
+{
+    font-size:25px ;
+    text-decoration:none ;
+    display:inline ;
+    justify-content:center ;
+    padding-top:20px ;
+}
+
